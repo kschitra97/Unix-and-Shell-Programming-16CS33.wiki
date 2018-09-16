@@ -27,7 +27,9 @@ You can verify the exit status by checking the value of the special shell variab
 
 false; echo "The previous command's exit status is $?."
 The previous command's exit status is 1.
+
 ![](https://github.com/kschitra97/Unix-and-Shell-Programming-16CS33/blob/master/falsecommand.png?raw=true)
+
 Two examples of using false in an "if" statement:
 
 if false; then echo "False"; else echo "True"; fi
