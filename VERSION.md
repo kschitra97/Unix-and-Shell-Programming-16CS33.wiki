@@ -6,6 +6,6 @@
 
 version command is used to check the current version of any tool we are using
 ## for example
-* we can check the current version of OS
+* to display some of your system information including the Linux kernel version:
 * or editor
 * or compiler as shown in snapshot 
