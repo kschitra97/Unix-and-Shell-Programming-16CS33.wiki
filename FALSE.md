@@ -23,7 +23,7 @@ Outputs nothing, with an exit status of 1.
 false true maybe-true maybe-false "possibly partly true" 6 file.jpg -t -x
 Outputs nothing, with an exit status of 1.
 
-You can verify the exit status by checking the value of the special shell variable ?, which contains the exit status of 
+ 
 
 ![](https://github.com/kschitra97/Unix-and-Shell-Programming-16CS33/blob/master/falsecommand.png?raw=true)
 
